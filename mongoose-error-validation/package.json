@@ -1,0 +1,12 @@
+{
+  "name": "mongoose-error-validation",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.18.0"
+  }
+}
